@@ -56,3 +56,28 @@ through `server/localAuth.ts` and university SSO through
 anyone learning the system.
 
 **Status:** not started.
+
+### Remove licence key restrictions
+
+Some features in the live app are only enabled with a licence key. Remove the
+licence check so that all features are always enabled.
+
+Note: there is no licence code in this repository. It was added after the
+4 March 2026 snapshot this repository was rebuilt from, so it only exists in
+the newer code the live app was built from. Find that code first.
+
+**Status:** not started.
+
+### Vendor management: table view
+
+The vendor management page shows vendors as a screen of boxes (cards). Change
+it to a table.
+
+**Status:** not started.
+
+### Review reporting
+
+The reporting feels clunky, and it isn't clear what it is trying to achieve.
+Review what the reports are for and how they should work.
+
+**Status:** not started.
